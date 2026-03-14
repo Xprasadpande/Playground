@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "version": 2,
+    "createdAt": "2026-03-14T06:01:53.130Z"
+  },
+  "classrooms": [
+    {
+      "id": "classroom-grade-10-a",
+      "name": "Grade 10 A",
+      "subject": "General Science",
+      "teacherId": "teacher-ananya"
+    }
+  ],
+  "users": [
+    {
+      "id": "teacher-ananya",
+      "name": "Ananya Rao",
+      "email": "teacher@examiner.ai",
+      "password": "demo123",
+      "role": "teacher",
+      "classroomId": "classroom-grade-10-a"
+    },
+    {
+      "id": "student-aarav",
+      "name": "Aarav Mehta",
+      "email": "aarav@student.ai",
+      "password": "demo123",
+      "role": "student",
+      "classroomId": "classroom-grade-10-a"
+    },
+    {
+      "id": "student-riya",
+      "name": "Riya Sharma",
+      "email": "riya@student.ai",
+      "password": "demo123",
+      "role": "student",
+      "classroomId": "classroom-grade-10-a"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "assignment-photosynthesis",
+      "title": "Photosynthesis descriptive answer",
+      "classroomId": "classroom-grade-10-a",
+      "teacherId": "teacher-ananya",
+      "status": "ACTIVE",
+      "deadline": "2026-03-20T17:00:00.000Z",
+      "question": "Explain the process of photosynthesis in plants.",
+      "modelAnswer": "Photosynthesis occurs in chloroplasts. Chlorophyll absorbs sunlight energy. Plants use carbon dioxide and water to produce glucose. Oxygen is released as a by-product.",
+      "rubric": "Location in chloroplasts = 2\nRole of chlorophyll and sunlight = 2\nUses carbon dioxide and water = 2\nProduces glucose = 2\nReleases oxygen = 2",
+      "sampleStudentAnswer": "Photosynthesis happens inside chlorophyll-containing plastids. The chlorophyll captures sunlight, and the plant uses carbon dioxide plus water to make glucose. Oxygen is given out in the process.",
+      "createdAt": "2026-03-14T09:00:00.000Z",
+      "updatedAt": "2026-03-14T09:00:00.000Z"
+    },
+    {
+      "id": "assignment-water-cycle",
+      "title": "Water cycle and rainfall answer",
+      "classroomId": "classroom-grade-10-a",
+      "teacherId": "teacher-ananya",
+      "status": "ACTIVE",
+      "deadline": "2026-03-24T17:00:00.000Z",
+      "question": "Describe the main stages of the water cycle and explain how rainfall occurs.",
+      "modelAnswer": "The water cycle begins with evaporation, where the sun heats water in rivers, lakes, and oceans and turns it into water vapour. Transpiration from plants also adds water vapour to the air. As moist air rises it cools, causing condensation and the formation of clouds. When water droplets in the clouds become heavy enough, precipitation occurs in the form of rain.",
+      "rubric": "Evaporation from water bodies = 2\nTranspiration from plants = 2\nCondensation forms clouds = 2\nCooling of rising moist air = 2\nPrecipitation or rainfall = 2",
+      "sampleStudentAnswer": "The sun causes water to evaporate from lakes and seas. Water also comes from plants. This vapour rises, cools, and forms clouds. When the droplets become heavy, rain falls to the ground.",
+      "createdAt": "2026-03-14T09:15:00.000Z",
+      "updatedAt": "2026-03-14T09:15:00.000Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "submission-riya-water-cycle",
+      "assignmentId": "assignment-water-cycle",
+      "studentId": "student-riya",
+      "answerText": "The sun causes water to evaporate from lakes and seas. Water also comes from plants. This vapour rises and forms clouds. Later rain falls when droplets become heavy.",
+      "submittedAt": "2026-03-14T09:45:00.000Z",
+      "updatedAt": "2026-03-14T09:45:00.000Z",
+      "autoResult": {
+        "score": 2.5,
+        "maxScore": 10,
+        "percentage": 25,
+        "relevance": {
+          "score": 0.25,
+          "label": "Relevant",
+          "flagged": false,
+          "reason": "The answer is semantically aligned with the expected topic."
+        },
+        "rubricItems": [
+          {
+            "id": "rubric-1",
+            "label": "Evaporation from water bodies",
+            "weight": 2
+          },
+          {
+            "id": "rubric-2",
+            "label": "Transpiration from plants",
+            "weight": 2
+          },
+          {
+            "id": "rubric-3",
+            "label": "Condensation forms clouds",
+            "weight": 2
+          },
+          {
+            "id": "rubric-4",
+            "label": "Cooling of rising moist air",
+            "weight": 2
+          },
+          {
+            "id": "rubric-5",
+            "label": "Precipitation or rainfall",
+            "weight": 2
+          }
+        ],
+        "claims": [
+          {
+            "id": "claim-1",
+            "text": "The water cycle begins with evaporation",
+            "keywords": [
+              "water",
+              "cycle",
+              "begin",
+              "evaporation"
+            ],
+            "weight": 1,
+            "rubricLabel": "Evaporation from water bodies",
+            "awardedMarks": 0,
+            "confidence": 0.22,
+            "coverage": 0.25,
+            "evidence": "Water also comes from plants.",
+            "matchedKeywords": [
+              "water"
+            ],
+            "status": "Missing",
+            "scoreValue": 0
+          },
+          {
+            "id": "claim-2",
+            "text": "the sun heats water in rivers, lakes, and oceans and turns it into water vapour",
+            "keywords": [
+              "sun",
+              "heat",
+              "water",
+              "river",
+              "lak",
+              "ocean",
+              "turn",
+              "vapour"
+            ],
+            "weight": 1,
+            "rubricLabel": "Evaporation from water bodies",
+            "awardedMarks": 0.5,
+            "confidence": 0.41,
+            "coverage": 0.5,
+            "evidence": "The sun causes water to evaporate from lakes and seas. Water also comes from plants. This vapour rises and forms clouds. Later rain falls when droplets become heavy.",
+            "matchedKeywords": [
+              "sun",
+              "water",
+              "lak",
+              "vapour"
+            ],
+            "status": "Partial",
+            "scoreValue": 0.5
+          },
+          {
+            "id": "claim-3",
+            "text": "Transpiration from plants also adds water vapour to the air",
+            "keywords": [
+              "transpiration",
+              "plant",
+              "also",
+              "adds",
+              "water",
+              "vapour",
+              "air"
+            ],
+            "weight": 2,
+            "rubricLabel": "Transpiration from plants",
+            "awardedMarks": 1,
+            "confidence": 0.46,
+            "coverage": 0.57,
+            "evidence": "The sun causes water to evaporate from lakes and seas. Water also comes from plants. This vapour rises and forms clouds. Later rain falls when droplets become heavy.",
+            "matchedKeywords": [
+              "plant",
+              "also",
+              "water",
+              "vapour"
+            ],
+            "status": "Partial",
+            "scoreValue": 0.5
+          },
+          {
+            "id": "claim-5",
+            "text": "When water droplets in the clouds become heavy enough, precipitation occurs in the form of rain",
+            "keywords": [
+              "water",
+              "droplet",
+              "cloud",
+              "become",
+              "heavy",
+              "enough",
+              "precipitation",
+              "occur",
+              "produce",
+              "rain"
+            ],
+            "weight": 2,
+            "rubricLabel": "Condensation forms clouds",
+            "awardedMarks": 1,
+            "confidence": 0.59,
+            "coverage": 0.7,
+            "evidence": "The sun causes water to evaporate from lakes and seas. Water also comes from plants. This vapour rises and forms clouds. Later rain falls when droplets become heavy.",
+            "matchedKeywords": [
+              "water",
+              "droplet",
+              "cloud",
+              "become",
+              "heavy",
+              "produce",
+              "rain"
+            ],
+            "status": "Partial",
+            "scoreValue": 0.5
+          },
+          {
+            "id": "claim-4",
+            "text": "As moist air rises it cools, causing condensation and the formation of clouds",
+            "keywords": [
+              "moist",
+              "air",
+              "ris",
+              "cool",
+              "caus",
+              "condensation",
+              "formation",
+              "cloud"
+            ],
+            "weight": 2,
+            "rubricLabel": "Cooling of rising moist air",
+            "awardedMarks": 0,
+            "confidence": 0.31,
+            "coverage": 0.38,
+            "evidence": "The sun causes water to evaporate from lakes and seas. Water also comes from plants. This vapour rises and forms clouds. Later rain falls when droplets become heavy.",
+            "matchedKeywords": [
+              "ris",
+              "caus",
+              "cloud"
+            ],
+            "status": "Missing",
+            "scoreValue": 0
+          },
+          {
+            "id": "claim-synthetic-rubric-5",
+            "text": "Precipitation or rainfall",
+            "keywords": [
+              "precipitation",
+              "rainfall"
+            ],
+            "weight": 2,
+            "rubricLabel": "Precipitation or rainfall",
+            "awardedMarks": 0,
+            "confidence": 0,
+            "coverage": 0,
+            "evidence": "",
+            "matchedKeywords": [],
+            "status": "Missing",
+            "scoreValue": 0
+          }
+        ],
+        "feedback": {
+          "overallComment": "The answer needs significant improvement. Question focus: Describe the main stages of the water cycle and explain how rainfall occurs. The answer is semantically aligned with the expected topic.",
+          "strengths": [],
+          "improvements": [
+            "Develop further: the sun heats water in rivers, lakes, and oceans and turns it into water vapour",
+            "Develop further: Transpiration from plants also adds water vapour to the air",
+            "Develop further: When water droplets in the clouds become heavy enough, precipitation occurs in the form of rain"
+          ],
+          "misses": [
+            "Missing: The water cycle begins with evaporation",
+            "Missing: As moist air rises it cools, causing condensation and the formation of clouds",
+            "Missing: Precipitation or rainfall"
+          ]
+        },
+        "confidenceAverage": 0.33,
+        "needsReview": true,
+        "reviewReason": "Flagged because the semantic match confidence is low.",
+        "correctionIdeas": [
+          "Develop further: the sun heats water in rivers, lakes, and oceans and turns it into water vapour",
+          "Develop further: Transpiration from plants also adds water vapour to the air",
+          "Develop further: When water droplets in the clouds become heavy enough, precipitation occurs in the form of rain",
+          "Missing: The water cycle begins with evaporation",
+          "Missing: As moist air rises it cools, causing condensation and the formation of clouds",
+          "Missing: Precipitation or rainfall"
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "9e64e162-5ed9-41c5-839c-cae4eb999da2",
+      "assignmentId": "assignment-photosynthesis",
+      "studentId": "student-aarav",
+      "answerText": "Photosynthesis happens inside chlorophyll-containing plastids. The chlorophyll captures sunlight, and the plant uses carbon dioxide plus water to make glucose. Oxygen is given out in the process.",
+      "submittedAt": "2026-03-14T06:06:17.113Z",
+      "updatedAt": "2026-03-14T06:06:17.113Z",
+      "autoResult": {
+        "score": 9,
+        "maxScore": 10,
+        "percentage": 90,
+        "relevance": {
+          "score": 0.48,
+          "label": "Relevant",
+          "flagged": false,
+          "reason": "The answer is semantically aligned with the expected topic."
+        },
+        "rubricItems": [
+          {
+            "id": "rubric-1",
+            "label": "Location in chloroplasts",
+            "weight": 2
+          },
+          {
+            "id": "rubric-2",
+            "label": "Role of chlorophyll and sunlight",
+            "weight": 2
+          },
+          {
+            "id": "rubric-3",
+            "label": "Uses carbon dioxide and water",
+            "weight": 2
+          },
+          {
+            "id": "rubric-4",
+            "label": "Produces glucose",
+            "weight": 2
+          },
+          {
+            "id": "rubric-5",
+            "label": "Releases oxygen",
+            "weight": 2
+          }
+        ],
+        "claims": [
+          {
+            "id": "claim-1",
+            "text": "Photosynthesis occurs in chloroplasts",
+            "keywords": [
+              "photosynthesis",
+              "occur",
+              "chloroplast"
+            ],
+            "weight": 2,
+            "rubricLabel": "Location in chloroplasts",
+            "awardedMarks": 2,
+            "confidence": 0.89,
+            "coverage": 1,
+            "evidence": "Photosynthesis happens inside chlorophyll-containing plastids.",
+            "matchedKeywords": [
+              "photosynthesis",
+              "occur",
+              "chloroplast"
+            ],
+            "status": "Matched",
+            "scoreValue": 1
+          },
+          {
+            "id": "claim-2",
+            "text": "Chlorophyll absorbs sunlight energy",
+            "keywords": [
+              "chlorophyll",
+              "absorb",
+              "sunlight",
+              "energy"
+            ],
+            "weight": 2,
+            "rubricLabel": "Role of chlorophyll and sunlight",
+            "awardedMarks": 2,
+            "confidence": 0.62,
+            "coverage": 0.75,
+            "evidence": "The chlorophyll captures sunlight, and the plant uses carbon-dioxide plus water to make glucose.",
+            "matchedKeywords": [
+              "chlorophyll",
+              "absorb",
+              "sunlight"
+            ],
+            "status": "Matched",
+            "scoreValue": 1
+          },
+          {
+            "id": "claim-3",
+            "text": "Plants use carbon-dioxide and water to produce glucose",
+            "keywords": [
+              "plant",
+              "use",
+              "carbon-dioxide",
+              "water",
+              "produce",
+              "glucose"
+            ],
+            "weight": 2,
+            "rubricLabel": "Uses carbon dioxide and water",
+            "awardedMarks": 2,
+            "confidence": 0.89,
+            "coverage": 1,
+            "evidence": "The chlorophyll captures sunlight, and the plant uses carbon-dioxide plus water to make glucose.",
+            "matchedKeywords": [
+              "plant",
+              "use",
+              "carbon-dioxide",
+              "water",
+              "produce",
+              "glucose"
+            ],
+            "status": "Matched",
+            "scoreValue": 1
+          },
+          {
+            "id": "claim-synthetic-rubric-4",
+            "text": "Produces glucose",
+            "keywords": [
+              "produce",
+              "glucose"
+            ],
+            "weight": 2,
+            "rubricLabel": "Produces glucose",
+            "awardedMarks": 2,
+            "confidence": 0.78,
+            "coverage": 1,
+            "evidence": "The chlorophyll captures sunlight, and the plant uses carbon-dioxide plus water to make glucose.",
+            "matchedKeywords": [
+              "produce",
+              "glucose"
+            ],
+            "status": "Matched",
+            "scoreValue": 1
+          },
+          {
+            "id": "claim-4",
+            "text": "Oxygen is released as a by-product",
+            "keywords": [
+              "oxygen",
+              "release",
+              "by-product"
+            ],
+            "weight": 2,
+            "rubricLabel": "Releases oxygen",
+            "awardedMarks": 1,
+            "confidence": 0.62,
+            "coverage": 0.67,
+            "evidence": "Oxygen is released in the process.",
+            "matchedKeywords": [
+              "oxygen",
+              "release"
+            ],
+            "status": "Partial",
+            "scoreValue": 0.5
+          }
+        ],
+        "feedback": {
+          "overallComment": "Excellent coverage with only minor gaps. Question focus: Explain the process of photosynthesis in plants. The answer is semantically aligned with the expected topic.",
+          "strengths": [
+            "Covered: Photosynthesis occurs in chloroplasts",
+            "Covered: Chlorophyll absorbs sunlight energy",
+            "Covered: Plants use carbon-dioxide and water to produce glucose"
+          ],
+          "improvements": [
+            "Develop further: Oxygen is released as a by-product"
+          ],
+          "misses": []
+        },
+        "confidenceAverage": 0.76,
+        "needsReview": false,
+        "reviewReason": "Auto-graded successfully.",
+        "correctionIdeas": [
+          "Develop further: Oxygen is released as a by-product"
+        ]
+      },
+      "review": null
+    }
+  ]
+}
